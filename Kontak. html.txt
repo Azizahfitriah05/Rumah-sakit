@@ -1,0 +1,8 @@
+<h2>Hubungi Kami / Buat Janji</h2>
+<table cellpadding="6">
+<tr><td><b>Nama</b></td><td><input type="text" size="30"></td></tr>
+<tr><td><b>No. Telepon</b></td><td><input type="text" size="30"></td></tr>
+<tr><td><b>Poliklinik</b></td><td><select><option>Umum</option><option>Anak</option><option>Penyakit Dalam</option><option>Kandungan</option></select></td></tr>
+<tr><td valign="top"><b>Pesan</b></td><td><textarea rows="5" cols="40"></textarea></td></tr>
+<tr><td></td><td><input type="button" class="tombol" value="Kirim" onclick="alert('Terima kasih, pesan Anda telah kami terima.')"></td></tr>
+</table>
