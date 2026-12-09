@@ -1,0 +1,10 @@
+<h2>Layanan</h2>
+<table class="data">
+<tr><th>Layanan</th><th>Keterangan</th><th>Jam</th></tr>
+<tr><td>Poliklinik Umum</td><td>Pemeriksaan dan konsultasi kesehatan umum</td><td>08.00 - 14.00</td></tr>
+<tr><td>Poliklinik Spesialis</td><td>Anak, penyakit dalam, bedah, kandungan</td><td>09.00 - 15.00</td></tr>
+<tr><td>Unit Gawat Darurat</td><td>Penanganan darurat dan ambulans</td><td>24 jam</td></tr>
+<tr><td>Rawat Inap</td><td>Kamar kelas I, II, III dan VIP</td><td>24 jam</td></tr>
+<tr><td>Laboratorium</td><td>Pemeriksaan darah, urin, dan lainnya</td><td>07.00 - 20.00</td></tr>
+<tr><td>Radiologi</td><td>Rontgen dan USG</td><td>08.00 - 16.00</td></tr>
+</table>
