@@ -1,0 +1,10 @@
+<h2>Fasilitas</h2>
+<table width="100%" cellspacing="8"><tr>
+<td class="kotak" width="33%" valign="top"><p class="judul">Ruang Rawat Inap</p><p>Kamar bersih dan nyaman dengan pendingin ruangan dan kamar mandi dalam.</p></td>
+<td class="kotak" width="33%" valign="top"><p class="judul">Apotek 24 Jam</p><p>Obat lengkap dengan apoteker siap membantu setiap saat.</p></td>
+<td class="kotak" width="33%" valign="top"><p class="judul">Ambulans</p><p>Armada ambulans siaga untuk penjemputan dan rujukan pasien.</p></td>
+</tr><tr>
+<td class="kotak" valign="top"><p class="judul">Ruang Tunggu</p><p>Ruang tunggu ber-AC dengan kursi nyaman dan televisi.</p></td>
+<td class="kotak" valign="top"><p class="judul">Mushola &amp; Kantin</p><p>Tempat ibadah dan kantin untuk pasien dan keluarga.</p></td>
+<td class="kotak" valign="top"><p class="judul">Area Parkir</p><p>Parkir luas dan aman bagi pengunjung.</p></td>
+</tr></table>
