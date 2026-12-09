@@ -1,0 +1,27 @@
+body {font-family: Arial, verdana, sans-serif; font-size: 12px; margin: 0; background-color: #ffffff; color: #333333}
+a {font-weight: bold; color: #ee2e02; text-decoration: none}
+a:hover {text-decoration: underline}
+td {font-family: Arial, verdana, sans-serif; font-size: 12px; line-height: 1.5}
+p {margin-left: 2px; margin-top: 2px}
+p.judul {font-weight: bold; color: #ee2e02; font-size: 13px}
+
+.header {height: 239px; text-align: center; background: linear-gradient(to bottom, #1c5fa8 0%, #5aa7e6 60%, #e6f2fc 100%)}
+.header h1 {margin: 0; padding-top: 85px; font-size: 44px; color: #ffffff; text-shadow: 2px 2px 4px #0b2f55}
+.header h1 span {color: #ee2e02}
+.header p {font-size: 22px; font-style: italic; color: #ffffff; margin-top: 10px; text-shadow: 1px 1px 3px #0b2f55}
+
+.menu {background: linear-gradient(to bottom, #ffffff, #d9d9d9); border-bottom: 2px solid #888888; text-align: right; padding: 0}
+.menu a {display: inline-block; padding: 8px 22px; color: #222222; font-size: 13px}
+.menu a:hover {background: linear-gradient(to bottom, #ffe0c7, #ffb27a); text-decoration: none; color: #000000}
+.menu a.aktif {background: linear-gradient(to bottom, #ffe0c7, #ffb27a)}
+
+.kotak {background-color: #f4f9fe; border: 1px solid #c7ddf1; padding: 8px; margin-top: 6px}
+.kaki {text-align: center; color: #777777; padding: 12px; border-top: 1px solid #cccccc}
+
+h2 {color: #ee2e02; font-size: 18px; margin: 4px 0 8px 2px; border-bottom: 2px solid #c7ddf1; padding-bottom: 4px}
+table.data {border-collapse: collapse; width: 100%; margin-top: 6px}
+table.data th {background-color: #1c5fa8; color: #ffffff; padding: 6px; text-align: left; font-size: 12px}
+table.data td {border: 1px solid #c7ddf1; padding: 6px}
+table.data tr:nth-child(even) td {background-color: #f4f9fe}
+input, select, textarea {font-family: Arial, sans-serif; font-size: 12px; border: 1px solid #888888; padding: 4px}
+.tombol {background-color: #ee2e02; color: #ffffff; font-weight: bold; border: 0; padding: 6px 18px; cursor: pointer}
